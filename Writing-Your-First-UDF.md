@@ -143,5 +143,5 @@ When writing any UDF, ask yourself these questions:
 ## Next Steps
 
 - [[Working with Arrays]] — when your function needs range inputs or array outputs
-- [[Delegating to Excel Built‑ins]] — calling SUM, COUNTIF, TRANSPOSE from your UDF
+- [[Delegating to Excel Built‐ins]] — calling SUM, COUNTIF, TRANSPOSE from your UDF
 - [[Returning Errors]] — the full set of Excel error codes and when to use each
