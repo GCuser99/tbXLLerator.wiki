@@ -67,7 +67,7 @@ Public Function xlAutoOpen() As Long
 
     ' ... register more UDFs ...
 
-    xlAutoOpen = 1
+    Return 1
 End Function
 ```
 
@@ -95,7 +95,7 @@ Public Function xlAutoClose() As Long
     For Each udf In udfs
         udf.UnRegister
     Next udf
-    xlAutoClose = 1
+    Return 1
 End Function
 ```
 
@@ -145,7 +145,7 @@ End Function
 Public Function xlAutoRemove() As Long
     ' Nothing to do — cleanup is handled in xlAutoClose
     ' Could be used to display a message or write to the registry
-    xlAutoRemove = 1
+    Return 1
 End Function
 ```
 
