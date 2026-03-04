@@ -1,6 +1,4 @@
 
----
-
 ## Prerequisites
 
 - Wayne Phillips' [twinBASIC](https://twinbasic.com) compiler
