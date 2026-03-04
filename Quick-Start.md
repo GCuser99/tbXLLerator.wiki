@@ -1,4 +1,3 @@
-# Quick Start
 
 This page walks through a minimal working XLL — a single UDF that multiplies two numbers. By the end you'll understand the three pieces every XLL UDF requires: the function itself, its registration, and its cleanup.
 
