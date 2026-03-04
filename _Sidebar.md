@@ -32,4 +32,5 @@
 * \[\[Error Codes]]
 * \[\[U vs Q Registration]]
 * \[\[FP12 Type]]
+* \[\[Excel's xlAuto Callbacks]]
 * \[\[Performance Testing]]

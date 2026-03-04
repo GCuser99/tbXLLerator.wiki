@@ -48,11 +48,8 @@ Public Function xlAutoOpen() As Long
     Set udf = New UDF
     With udf
         .ProcName = "TBXLL_Multiply"
-        .FuncText = "TBXLL_Multiply"
         .Category = "My Add-In"
         .FuncHelp = "Multiplies two numbers"
-        .Volatile = False
-        .ThreadSafe = True
         .AddArgument Name:="Num1", Help:="First number"
         .AddArgument Name:="Num2", Help:="Second number"
         .Register
