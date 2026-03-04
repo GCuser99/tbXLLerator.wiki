@@ -159,6 +159,9 @@ The first character is the return type (default `U` for `XLOPER12`). Then one ch
 For example, a thread-safe function taking two `XLOPER12` arguments and returning an `XLOPER12` gets type-text `UUU$`.
 
 ---
+>[!NOTE]
+>Microsoft documents several [registration bugs and corresponding work-arounds](https://learn.microsoft.com/en-us/office/client-developer/excel/known-issues-in-excel-xll-development). tbXLLerator implements those work-arounds.
+--- 
 
 ## Next Steps
 
