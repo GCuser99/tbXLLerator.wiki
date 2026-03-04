@@ -18,7 +18,7 @@
 
 * \[\[Writing Your First UDF]]
 * \[\[Working with Arrays]]
-* \[\[Delegating to Excel Builtins]]
+* \[\[Delegating to Excel Built-ins]]
 * \[\[Returning Errors]]
 * \[\[Optional Arguments]]
 * \[\[Cell References and Sheet Names]]
