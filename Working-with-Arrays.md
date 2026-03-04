@@ -153,6 +153,6 @@ FP12 avoids the overhead of `Variant` arrays and `xlCoerce`, but can't represent
 
 ## Next Steps
 
-- [[Delegating to Excel Built‑ins]] — passing ranges to SUM, COUNTIF, etc.
+- [[Delegating to Excel Built‐ins]] — passing ranges to SUM, COUNTIF, etc.
 - [[Performance Tuning]] — array vs scalar UDF performance considerations
 - [[FP12 Type]] — the numeric-only array alternative
