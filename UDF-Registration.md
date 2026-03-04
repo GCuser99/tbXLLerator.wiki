@@ -160,7 +160,7 @@ For example, a thread-safe function taking two `XLOPER12` arguments and returnin
 
 ---
 >[!NOTE]
->Microsoft documents several [registration bugs and corresponding work-arounds](https://learn.microsoft.com/en-us/office/client-developer/excel/known-issues-in-excel-xll-development). tbXLLerator implements those work-arounds.
+>Microsoft documents several [registration bugs and corresponding work-arounds](https://learn.microsoft.com/en-us/office/client-developer/excel/known-issues-in-excel-xll-development). tbXLLerator implements those work-arounds in the background so that you do not have to.
 --- 
 
 ## Next Steps
