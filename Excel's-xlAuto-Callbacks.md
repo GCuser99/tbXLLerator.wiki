@@ -1,4 +1,3 @@
-# Excel's xlAuto Callbacks
 
 Excel communicates with your XLL through a set of well-known callback functions that follow the `xlAuto*` naming convention. When Excel needs to load, unload, or interact with your add-in, it calls these entry points in a defined sequence. The tbXLLerator framework implements all of them in the `AutoCallbacks` module.
 
