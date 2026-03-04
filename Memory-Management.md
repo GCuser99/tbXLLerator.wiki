@@ -1,4 +1,3 @@
-# Memory Management
 
 Memory management is the most critical aspect of XLL development. Get it wrong and you'll see crashes, memory leaks, or corrupt results. tbXLLerator provides a well-defined pattern that handles the complexity for you — but understanding *why* the pattern exists will help you use it correctly and debug issues when they arise.
 

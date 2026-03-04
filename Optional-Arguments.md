@@ -1,4 +1,3 @@
-# Optional Arguments
 
 Excel functions commonly have optional parameters — think of `ROUND(number, [digits])` where digits defaults to 0. XLL UDFs support the same pattern by detecting `xltypeMissing`.
 

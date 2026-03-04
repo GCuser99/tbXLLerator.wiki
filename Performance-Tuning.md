@@ -1,4 +1,3 @@
-# Performance Tuning
 
 XLL UDFs are already faster than VBA and COM add-ins by virtue of being native compiled code with direct access to Excel's calculation engine. But there are choices within the XLL framework that can further affect performance by an order of magnitude or more.
 

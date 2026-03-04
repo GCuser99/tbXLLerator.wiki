@@ -1,4 +1,3 @@
-# FP12 Type
 
 The `FP12` registration type (`rdtFP12`, type char `K%`) is a specialized alternative to XLOPER12 for functions that work exclusively with numeric arrays. It provides a more direct path to the data — no `Variant` boxing, no per-element type checking, and no `xlCoerce` overhead.
 

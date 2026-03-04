@@ -1,4 +1,3 @@
-# Architecture
 
 This page describes how the tbXLLerator framework is organized and how the pieces fit together.
 

@@ -1,4 +1,3 @@
-# Cell References and Sheet Names
 
 Some UDFs need to know *where* a cell is, not just its value. For example, a function that returns a cell's address, or one that extracts the sheet name. These patterns require working with raw cell references — which is only possible with type-`U` registration.
 

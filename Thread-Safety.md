@@ -1,4 +1,3 @@
-# Thread Safety
 
 One of the biggest advantages of XLL UDFs over VBA is multithreaded recalculation. When you register a UDF with `ThreadSafe = True`, Excel can call it concurrently across multiple CPU cores, dramatically improving recalculation speed for workbooks with many cells calling the same function.
 

@@ -1,4 +1,3 @@
-# Argument Binding
 
 When Excel calls your UDF, it passes raw `XLOPER12` structures. These can contain any type — a number, a string, a boolean, an error, a cell reference, or even a 2D array. Before you can use the data, you need to coerce it into a typed value. That's what `BindU()` and `BindQ()` do.
 

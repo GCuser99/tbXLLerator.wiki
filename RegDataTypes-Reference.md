@@ -1,4 +1,3 @@
-# RegDataTypes Reference
 
 The `RegDataTypes` enum controls how arguments and return values are passed between Excel and your UDF at the registration level. The choice affects what data your function receives, how much work Excel does before calling you, and what type-text character is emitted in the registration string.
 

@@ -1,4 +1,3 @@
-# Error Codes
 
 Excel defines a fixed set of error values. XLL UDFs return these via `GetXLErr12()` or propagate them from input arrays via `CVErr()`.
 

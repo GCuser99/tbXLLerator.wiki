@@ -1,4 +1,3 @@
-# U vs Q Registration
 
 When registering UDF arguments as XLOPER12, you choose between type `U` (raw) and type `Q` (pre-coerced). This choice affects what data your function receives, what operations are available, and performance characteristics.
 

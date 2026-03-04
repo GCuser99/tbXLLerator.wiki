@@ -1,4 +1,3 @@
-# Returning Errors
 
 Excel has a well-defined set of error values that users recognize. Returning the appropriate error from your UDF makes it behave like a native Excel function — errors propagate correctly through dependent formulas, and users understand what went wrong.
 

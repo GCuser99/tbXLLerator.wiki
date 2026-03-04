@@ -1,4 +1,3 @@
-# Delegating to Excel Built‑ins
 
 One of the most powerful features of XLL development is the ability to call Excel's own built-in functions from within your UDF. This lets you leverage SUM, COUNTIF, TRANSPOSE, ROUND, and hundreds of other functions as building blocks, rather than reimplementing their logic.
 

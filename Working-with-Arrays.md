@@ -1,4 +1,3 @@
-# Working with Arrays
 
 Many real-world UDFs need to accept ranges as input, process arrays of data, or return multi-cell results. This page covers the patterns for array input via `btArray`, element-by-element processing, and array output via `GetXLMulti12`.
 

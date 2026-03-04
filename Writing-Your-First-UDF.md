@@ -1,4 +1,3 @@
-# Writing Your First UDF
 
 This guide walks through building a UDF from scratch — not by copying a template, but by understanding each decision. We'll build a function that takes a number and returns its square root, with proper error handling for negative inputs.
 

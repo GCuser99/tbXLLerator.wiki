@@ -1,4 +1,3 @@
-# BindType Reference
 
 The `BindType` enum specifies the target type for `BindU()` and `BindQ()` argument coercion.
 

@@ -1,4 +1,3 @@
-# XLL Fundamentals
 
 This page explains the core concepts behind Excel XLL development. If you're coming from VBA, some of this will feel unfamiliar — XLLs operate at a lower level than VBA, closer to how Excel's own built-in functions work.
 
