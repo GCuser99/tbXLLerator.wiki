@@ -1,4 +1,3 @@
-# UDF Registration
 
 Excel doesn't discover XLL functions automatically. Every UDF must be explicitly registered in `xlAutoOpen` so that Excel knows the function name, its argument types, help text, and behavioral flags. The `UDF` class encapsulates this process.
 
