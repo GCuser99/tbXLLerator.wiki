@@ -101,4 +101,4 @@ Optional arguments are registered the same way as required arguments — Excel d
 ## Next Steps
 
 - [[Argument Binding]] — the full set of bind types
-- [[Delegating to Excel Built‑ins]] — passing `GetXLMissing12()` to built-ins
+- [[Delegating to Excel Built‐ins]] — passing `GetXLMissing12()` to built-ins
