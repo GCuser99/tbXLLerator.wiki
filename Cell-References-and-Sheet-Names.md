@@ -148,4 +148,4 @@ A blank cell returns `Empty` (VarType = `vbEmpty`), while a cell containing `0` 
 
 - [[U vs Q Registration]] — why reference access requires type U
 - [[Argument Binding]] — the full btSingleCellRef and btValue documentation
-- [[Delegating to Excel Built‑ins]] — using `xlSheetNm` and `xlfAddress`
+- [[Delegating to Excel Built‐ins]] — using `xlSheetNm` and `xlfAddress`
