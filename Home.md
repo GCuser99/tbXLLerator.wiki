@@ -19,7 +19,7 @@ Excel supports several add-in technologies. Here's where XLL fits in:
 | Technology | Language | Thread-Safe Calc | Performance | Function Wizard |
 |------------|----------|-----------------|-------------|-----------------|
 | **XLL** | C/C++, twinBASIC | Yes | Fastest | Full support |
-| **COM Add-in** | VB.NET, C# | No | Moderate | Limited |
+| **COM Add-in** | VB.NET, C#, twinBASIC | No | Moderate | Limited |
 | **VBA** | VBA | No | Slowest | No |
 | **Office.js** | JavaScript | N/A | Varies | Partial |
 
