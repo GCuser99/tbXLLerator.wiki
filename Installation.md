@@ -26,7 +26,7 @@
 2. Click **Browse** and select the `.xll` file you built
 3. The add-in will load and UDFs will be available in the Function Wizard under the category defined in `xlAutoOpen`
 
-<img src="img/Excel-Addins.png" alt="" width="50%">
+<img src="img/Excel-Addins4.png" alt="" width="50%">
 
 ---
 
