@@ -35,11 +35,13 @@
 To use the framework in your own project:
 
 1. Create a new **Standard DLL** project in twinBASIC
-2. Import the `ExcelSDK`, `Helpers`, `AutoCallbacks`, and `UDF` class files into your project
+2. Import the `ExcelSDK`, `Helpers`, `AutoCallbacks`, and `UDFReg` .twin files into your project
 3. Set the build output path to produce a `.xll` file (see tip above)
 4. Add your UDF functions following the patterns in the `Demos` module
 5. Register each UDF in `xlAutoOpen` using the `UDF` class
 6. Unregister in `xlAutoClose` by iterating the `udfs` collection
+7. Set the desired bitness (win32 or win64) and click on Build button
+8. The compiled .xll add-in should be located in win32 or win64 folder(s) in your project folder
 
 ---
 
