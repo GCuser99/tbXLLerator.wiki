@@ -94,7 +94,7 @@ Thread 2: returns pResult2  ← correct
 
 There is one case where `Static` variables are acceptable in thread-safe UDFs: **immutable-after-initialization** data. If a `Static` variable is set once and never modified again, concurrent reads are safe because all threads see the same value.
 
-The `TBXLL_Timestamp` demo illustrates this:
+The `TBXLL_Timestamp` example below illustrates this:
 
 ```vba
 Static freq As LongLong

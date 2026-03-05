@@ -57,7 +57,7 @@ Use with `ReadFP12()` helper. Best for high-performance numeric array processing
 
 Excel extracts the numeric value directly and passes it as a native `Double`. No XLOPER12 overhead, no binding step, no heap allocation for the return value.
 
-The fastest option for simple numeric functions, but you lose the ability to return errors, handle non-numeric input gracefully, or detect missing arguments.
+This is often the **fastest option** for simple numeric functions, but you lose the ability to return errors, handle non-numeric input gracefully, or detect missing arguments.
 
 **Function signature (argument):** `ByVal arg As Double`
 **Function signature (return):** `As Double`
