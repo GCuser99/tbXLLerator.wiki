@@ -85,7 +85,6 @@ Arguments are added via the `AddArgument` method:
 | `Help` | `String` | `""` | Help text shown for this argument in the Wizard |
 | `Type` | `RegDataTypes` | `rdtXLOPER12U` | Argument type encoding. See [[RegDataTypes Reference]]. |
 
----
 >[!NOTE]
 >Excel has a limit on the total character length (255) of all argument names combined. tbXLLerator truncates the combined argument names if the limit is exceeded to prevent registration failure. The UDF will still work and show in the Function Wizard, without the annotation for truncated names. If you have many input arguments, try to keep the names short, to avoid this problem. In twinBASIC, you can run xlAutoOpen to see potential registration warning messages in the Debug window.  
 --- 
