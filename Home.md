@@ -29,7 +29,7 @@ XLL add-ins are native DLLs that plug directly into Excel's calculation engine. 
 
 ## Wiki Structure
 
-This wiki is organized into three sections:
+This wiki is organized into four sections:
 
 **Getting Started** covers installation, prerequisites, and a minimal working example to get you up and running.
 
