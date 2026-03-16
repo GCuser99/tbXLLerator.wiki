@@ -95,8 +95,8 @@ After building and loading the XLL in Excel:
 
 Every UDF you write will follow this same three-part pattern:
 
-1. **Function body** — `[DllExport]`, receive `XLOPER12` args, bind them, compute, return via `AllocResultToCaller`
+1. **Function body** — `[DllExport]`, usually receive `XLOPER12` args, bind them, compute, return via `AllocResultToCaller`
 2. **Registration** — create a `UDF` object in `xlAutoOpen`, set properties, call `.Register`, store in collection
 3. **Cleanup** — iterate the collection in `xlAutoClose` and call `.UnRegister`
 
-The rest of this wiki explores each part in depth. Start with [[XLL Fundamentals]] for the conceptual foundation, or jump to a specific How-To Guide from the sidebar.
+The rest of this wiki explores each part in depth. Start with [[XLL Fundamentals]] for the conceptual foundation or jump to a specific How-To Guide from the sidebar.
