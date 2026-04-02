@@ -122,7 +122,7 @@ The class automatically appends `!0` if needed (Excel requires this suffix for U
 ```vba
 .HelpTopic = "C:\path\to\help.chm!1001"
 ```
-The number after `!` is the numeric Help Context ID.
+The number after `!` is the numeric Help Context ID, an entry point into the .chm file.
 
 ---
 
