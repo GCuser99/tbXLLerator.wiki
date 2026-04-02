@@ -92,19 +92,6 @@ For example, summing a 10-element array in a twinBASIC loop avoids the `xlfSum` 
 
 ---
 
-## Measuring Performance
-
-The `TBXLL_Timestamp` demo function returns a high-resolution timestamp using `QueryPerformanceCounter`. Use it to measure recalculation time in the worksheet:
-
-1. Put `=TBXLL_Timestamp()` in a cell (stamps when recalc reaches it)
-2. Put your UDF calls in a range
-3. Put `=TBXLL_Timestamp(SomeCell)` in a cell that depends on the last UDF result
-4. The difference in seconds is the recalculation time for the UDFs between the two timestamps
-
-Because `TBXLL_Timestamp` accepts an optional input argument, you can create dependency chains that control the order Excel evaluates the timestamps relative to your UDFs.
-
----
-
 ## Next Steps
 
 - [[Thread Safety]] — ensuring your UDFs qualify for concurrent execution
